@@ -1,6 +1,6 @@
 {
   "name": "newline-iterator",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "description": "Line-by-line string iterator",
   "keywords": [
     "CR",
